@@ -1,0 +1,18 @@
+calendrier gestion de congés ?
+
+déjà pouvoir faire une liste des employés
+
+pouvoir attribuer des congés aux employés
+
+afficher les congés sur les jours concernés
+
+bibliothèque calendar
+
+
+avoir un dictionnaire d'employés et pouvoir leur attribuer des horaires de congé
+
+pouvoir récupérer ces horaires pour les afficher sur leur calendrier personnel (seulement leurs congés)
+ou un calendrier global (on voit les congés de tout le monde)
+
+
+étape suivante : représentation graphique du calendrier avec les jours où il y a des congés colorés en orange ou autre couleur choisie
