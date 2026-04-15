@@ -10,9 +10,19 @@ bibliothèque calendar
 
 
 avoir un dictionnaire d'employés et pouvoir leur attribuer des horaires de congé
+{'employé': [horaire1, horaire2, ...]}
 
 pouvoir récupérer ces horaires pour les afficher sur leur calendrier personnel (seulement leurs congés)
 ou un calendrier global (on voit les congés de tout le monde)
-
+# on affiche la liste des horaires pour un employé choisi
 
 étape suivante : représentation graphique du calendrier avec les jours où il y a des congés colorés en orange ou autre couleur choisie
+# on affiche la liste des congés pour un jour choisi
+
+
+
+base de donnée : le truc là des employés et de ses horaires de congés
+
+
+avoir un menu admin pour modifier les horaires de congé, faire une fonction pour en ajouter et en enlever(cap à 0, pas de négatifs)
+menu employé peut voir que les heures placées
